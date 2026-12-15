@@ -1,0 +1,3756 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>0</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>0</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.80707249409117,43.554497374595854 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>1</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>1</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.95224425192932,43.42869030750829 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>2</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>2</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.85864962550593,43.51774678501991 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>3</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>3</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.88438137360116,43.511247639679034 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>4</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>4</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.9033891420161,43.52736894200364 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>5</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>5</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.82950968001957,43.54662560152882 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>6</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>6</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.89365941252737,43.53159719819744 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>7</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>7</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.8485883624476,43.5198068981623 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>8</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>8</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.87997974977358,43.528492623552225 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>9</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>9</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.85014469295493,43.51604080850335 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>10</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>10</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.04545531994462,43.55862724400943 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>11</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>11</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.7631324674833,43.541874844085356 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>12</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>12</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.86205112867795,43.53425831490581 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>13</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>13</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.96436112082951,43.52226489575945 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>14</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>14</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.89204445757585,43.477826470497845 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>15</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>15</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.86089171024045,43.53667788887636 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>16</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>16</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.89811882952708,43.53137014156945 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>17</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>17</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.01053594328758,43.558870593585894 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>18</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>18</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.90412172835305,43.527916216880755 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>19</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>19</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.85082735793304,43.53873815832954 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>20</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>20</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.88670583953412,43.526127195825595 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>21</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>21</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.84063948366432,43.52783031311373 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>22</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>22</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.90772148773428,43.534163540170724 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>23</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>23</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.88450647831176,43.54474435660976 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>24</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>24</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.97161913281731,43.53205492771014 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>25</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>25</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.88450149770634,43.54501443220964 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>26</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>26</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.75426934101566,43.503420919958145 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>27</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>27</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.88468573404788,43.53502162618031 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>28</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>28</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.97102931058886,43.47937497310493 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>29</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>29</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.87016441264628,43.51732091110688 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>30</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>30</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.97379149371397,43.53531594951241 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>31</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>31</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.88657310725415,43.513159885874515 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>32</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>32</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.97230653274681,43.53530261041139 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>33</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>33</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.82445458748565,43.5201015375241 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>34</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>34</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.8622953942546,43.541013856569364 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>35</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>35</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.12061899156578,43.549505629571414 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>36</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>36</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.86388694718022,43.53535707199464 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>37</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>37</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.92154281669195,43.50863284078614 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>38</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>38</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.8694755463742,43.53433197587587 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>39</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>39</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.96448123063955,43.51524271373085 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>40</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>40</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.87000310405715,43.52596332285444 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>41</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>41</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.81182568748208,43.539419947311906 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>42</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>42</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.8648928243038,43.52132057127927 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>43</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>43</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.86505483605028,43.51267816775253 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>44</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>44</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.07939325217575,43.574032522916426 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>45</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>45</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.09867360595241,43.55176584391168 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>46</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>46</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.11680741605606,43.58162103262325 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>47</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>47</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.89488646529922,43.52539619128145 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>48</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>48</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.98536326662035,43.48733677151845 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>49</value>
+    </Data>
+    <Data name='classification'>
+      <value>1</value>
+    </Data>
+    <Data name='system:index'>
+      <value>49</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.81161853379642,43.56886124644676 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>50</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>50</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.78087759421187,43.56421557226997 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>51</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>51</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.80758246013662,43.45320556598001 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>52</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>52</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.85112300257542,43.46445647809143 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>53</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>53</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.09421132944871,43.601703450034364 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>54</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>54</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.80745841176126,43.49723496937503 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>55</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>55</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.04263744312365,43.572380002735315 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>56</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>56</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.82377050261083,43.574389383317886 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>57</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>57</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.91853531952788,43.53156509852042 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>58</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>58</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.02077299639585,43.568953324201146 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>59</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>59</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.83738824135789,43.465128024181915 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>60</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>60</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.0845839141333,43.62377675945476 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>61</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>61</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.88138368407515,43.47259024446585 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>62</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>62</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.7609752728648,43.502143166641574 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>63</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>63</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.81446218522517,43.55646511309833 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>64</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>64</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.88829469769148,43.52047002796644 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>65</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>65</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.81950848278119,43.450087783725344 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>66</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>66</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.78037787120364,43.51531781477906 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>67</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>67</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.94848043074006,43.49618782660187 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>68</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>68</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.97512744763506,43.478331270680556 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>69</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>69</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.81951898935458,43.449547635812074 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>70</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>70</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.02141553556763,43.552211132363006 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>71</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>71</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.78871311592414,43.52540105161496 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>72</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>72</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.834237943788,43.45537134610737 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>73</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>73</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.81867367362958,43.55002574777524 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>74</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>74</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.75223439934862,43.530141082919094 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>75</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>75</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.03900858360747,43.566947080272406 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>76</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>76</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.82103315692949,43.543297010620144 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>77</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>77</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.81383592074195,43.436792781378344 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>78</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>78</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.05825311587006,43.59547017845005 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>79</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>79</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.76233791519623,43.508100684765935 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>80</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>80</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.81779119694959,43.48113469931702 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>81</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>81</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.06523026791768,43.60092989522447 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>82</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>82</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.81576135730964,43.54702425493422 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>83</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>83</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.79875171107909,43.543335174450306 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>84</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>84</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.91434409077823,43.496138899358854 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>85</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>85</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.05418703460975,43.57031515136258 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>86</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>86</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.81801550198622,43.545696964762364 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>87</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>87</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.01418556732544,43.47165137706297 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>88</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>88</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.83472338184788,43.54586849332231 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>89</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>89</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.04888519816821,43.52948233412437 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>90</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>90</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.95624926101803,43.47599947153217 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>91</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>91</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.87122509641193,43.48032409446027 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>92</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>92</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.80553379544645,43.55718254049954 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>93</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>93</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.0585183767655,43.578454612572315 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>94</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>94</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.944288253083,43.43861192324263 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>95</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>95</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.77439723958007,43.49904633459893 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>96</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>96</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.0492097369244,43.532456414907806 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>97</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>97</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.04981417725614,43.51760451826714 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>98</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>98</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.81171433362677,43.52618269501612 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>99</value>
+    </Data>
+    <Data name='classification'>
+      <value>2</value>
+    </Data>
+    <Data name='system:index'>
+      <value>99</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.73658288416607,43.532940543477594 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>100</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>100</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.91429569591587,43.49883970487831 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>101</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>101</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.91996636199234,43.47215083310746 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>102</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>102</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.07458870665994,43.572372988850596 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>103</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>103</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.94408406601934,43.51424576995627 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>104</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>104</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.02340041877179,43.475242121247696 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>105</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>105</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.95434998556522,43.45707314932846 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>106</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>106</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.07606223523103,43.57319527875474 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>107</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>107</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.80253679885664,43.48340708676774 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>108</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>108</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.03505361806138,43.48884745043752 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>109</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>109</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.06712161231192,43.574743412319904 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>110</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>110</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.84987789732729,43.53008462600744 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>111</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>111</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.02358095848138,43.51009007605136 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>112</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>112</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.11322777647955,43.54701741243657 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>113</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>113</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.02834881848045,43.51364233852884 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>114</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>114</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.10287741176049,43.56881674862817 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>115</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>115</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.08168375660844,43.569999088109576 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>116</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>116</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.00525405183629,43.47346491751475 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>117</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>117</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.07183009799859,43.534263051063675 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>118</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>118</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.01074769140001,43.52321593284477 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>119</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>119</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.03204268901732,43.514754176970115 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>120</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>120</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.92254789745206,43.47298557272287 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>121</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>121</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.13387520802924,43.55744044820861 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>122</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>122</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.91055160616374,43.50069497345434 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>123</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>123</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.08497378465553,43.573537078897616 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>124</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>124</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.95139986695537,43.47757586506863 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>125</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>125</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.04370508692547,43.481356563928045 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>126</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>126</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.1114544575331,43.54133101429454 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>127</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>127</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.05927539847681,43.601421290667275 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>128</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>128</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.77028159322532,43.51899140787717 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>129</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>129</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.9465408381129,43.47969221838951 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>130</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>130</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.01791109102325,43.56217567774929 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>131</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>131</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.9758085282582,43.45996866303398 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>132</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>132</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.06508026268887,43.58661216324656 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>133</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>133</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.0031374774089,43.53449509993863 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>134</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>134</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.00038244373413,43.45397318091256 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>135</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>135</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.97844492690713,43.50159189478711 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>136</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>136</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.08820764097162,43.605437434522116 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>137</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>137</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.06302681852092,43.57525017137199 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>138</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>138</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.98547990191705,43.436013394177166 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>139</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>139</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.9873903952756,43.49924033280657 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>140</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>140</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.06873762151577,43.590423737774 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>141</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>141</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.98348176726702,43.46679034843551 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>142</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>142</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.0843935643796,43.58730872833592 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>143</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>143</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.04710793196132,43.571606982376125 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>144</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>144</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.98423698004382,43.465986675352745 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>145</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>145</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.01511385231659,43.528656142222566 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>146</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>146</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.9999123816141,43.52744367355165 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>147</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>147</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.79157991839877,43.530563756224964 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>148</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>148</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.0564790673707,43.566282233098185 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>149</value>
+    </Data>
+    <Data name='classification'>
+      <value>3</value>
+    </Data>
+    <Data name='system:index'>
+      <value>149</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.9196151956846,43.51266653025162 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>150</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>150</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.00922258552966,43.57101479164053 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>151</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>151</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.01003121079408,43.476207659471605 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>152</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>152</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.9597865449811,43.52924662604247 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>153</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>153</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.98866926725127,43.55597800115124 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>154</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>154</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.96493082864906,43.510654642423354 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>155</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>155</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.92707539056198,43.51057577777296 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>156</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>156</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.95574576570787,43.44060804042528 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>157</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>157</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.94930672235479,43.49133313992349 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>158</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>158</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.96424096764954,43.52928706886423 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>159</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>159</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.95979582881162,43.52870645995584 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>160</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>160</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.95451750573027,43.44735004532038 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>161</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>161</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.95669245799556,43.51490177604773 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>162</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>162</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.99321113830852,43.550885728542525 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>163</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>163</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.0367140486815,43.54774894314978 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>164</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>164</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.96270986851505,43.5319744393733 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>165</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>165</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.81200516177933,43.47351117041095 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>166</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>166</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.96000343826807,43.43011179179188 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>167</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>167</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.94831165592466,43.505910828462895 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>168</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>168</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.95835287021124,43.52626219380893 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>169</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>169</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.81014416156984,43.54939704052519 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>170</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>170</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.95912774689812,43.52437837316268 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>171</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>171</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.94865458566282,43.50753473996627 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>172</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>172</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.96603948227167,43.510934800323106 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>173</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>173</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.9503650796434,43.45163406410594 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>174</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>174</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.0868801048648,43.619473180068844 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>175</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>175</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.95963284317614,43.43010842052789 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>176</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>176</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.94864052107691,43.50834498920661 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>177</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>177</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.94483569391872,43.513712457637766 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>178</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>178</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.92651033962379,43.500575804315154 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>179</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>179</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.9645613410732,43.53226134831829 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>180</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>180</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.98790844653549,43.55705176462194 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>181</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>181</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.96902519478158,43.53176143995207 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>182</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>182</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.96597699854703,43.53632603710796 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>183</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>183</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.94411703146865,43.51235519293919 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>184</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>184</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.9725539431264,43.54259820590138 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>185</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>185</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.97447446630595,43.53883370268599 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>186</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>186</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.94863583275142,43.50861507226032 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>187</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>187</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.92352297105649,43.50162822118556 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>188</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>188</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.06849835075401,43.557736825055365 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>189</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>189</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.96679788787112,43.53174133251679 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>190</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>190</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.94412644958,43.51181502795823 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>191</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>191</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.92535922126532,43.46085627286741 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>192</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>192</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.96459368762444,43.530370764925266 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>193</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>193</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.8082501614103,43.43808534145581 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>194</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>194</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.95943391753663,43.528162915875996 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>195</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>195</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.94557790305275,43.51371930529822 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>196</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>196</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.9441123223149,43.51262527540985 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>197</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>197</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.97453726425225,43.491292092812635 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>198</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>198</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-80.01041090908348,43.47567069052304 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>199</value>
+    </Data>
+    <Data name='classification'>
+      <value>4</value>
+    </Data>
+    <Data name='system:index'>
+      <value>199</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.9426326475952,43.512341474176615 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>200</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>200</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.86749081451772,43.52134633680222 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>201</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>201</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.97176546563777,43.545292363405196 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>202</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>202</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.97707330207439,43.538856985678564 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>203</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>203</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.96246366440695,43.524678821590854 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>204</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>204</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.96154059630793,43.535205325252086 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>205</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>205</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.85079976278799,43.52063952430448 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>206</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>206</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.9032618931369,43.53439096947836 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>207</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>207</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.97032623483243,43.54257816325191 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>208</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>208</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.97990222668723,43.54725612924573 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>209</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>209</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.8555224079751,43.5260894001638 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>210</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>210</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.75648435391585,43.50398528506564 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>211</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>211</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.97836678712034,43.55021378718866 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>212</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>212</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.85396310837919,43.51040651426004 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>213</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>213</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.84909810577231,43.51251864690501 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>214</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>214</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.83432233533327,43.50885731410694 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>215</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>215</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.85128363256959,43.51470163115115 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>216</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>216</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.96667336493053,43.53903358250283 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>217</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>217</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.93386341720696,43.46228652731115 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>218</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>218</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.96335401080981,43.51604287615681 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>219</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>219</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.96294588312786,43.51820018149838 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>220</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>220</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.97527645569889,43.53532926933049 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>221</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>221</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.96334938684707,43.516312960111776 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>222</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>222</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.9662261419958,43.52174152378426 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>223</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>223</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.85773923112895,43.5266518209127 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>224</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>224</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.85173667215003,43.51038417413067 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>225</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>225</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.85371770827554,43.52337006955653 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>226</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>226</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.85017033623078,43.51469043954163 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>227</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>227</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.74603066602336,43.52494084117165 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>228</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>228</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.97954913883027,43.546172479880845 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>229</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>229</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.9674573727696,43.53660954200736 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>230</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>230</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.7425725205947,43.530575465883175 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>231</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>231</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.97840328437616,43.54805311784737 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>232</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>232</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.84599953110491,43.48034239217437 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>233</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>233</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.81566375293592,43.51406805378641 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>234</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>234</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.96402231473735,43.520370946600636 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>235</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>235</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.96111801826149,43.51656283155266 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>236</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>236</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.84248052984029,43.50921033040281 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>237</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>237</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.83956376594728,43.5064795050885 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>238</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>238</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.97190316991951,43.5371898587513 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>239</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>239</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.73444608209142,43.5285949230591 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>240</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>240</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.91464882393629,43.5412527577227 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>241</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>241</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.85222285771727,43.52389532144387 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>242</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>242</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.89443867351855,43.48892485598453 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>243</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>243</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.84213528207464,43.507856206114795 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>244</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>244</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.96407314898259,43.51740002385411 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>245</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>245</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.78226763182809,43.53208568740005 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>246</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>246</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.91499587406089,43.54260667442631 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>247</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>247</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.84723753935961,43.512770027123835 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>248</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>248</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.9526241525831,43.428153528241 </coordinates>
+  </Point>
+</Placemark><Placemark>
+  <ExtendedData>
+    <Data name='point_id'>
+      <value>249</value>
+    </Data>
+    <Data name='classification'>
+      <value>5</value>
+    </Data>
+    <Data name='system:index'>
+      <value>249</value>
+    </Data>
+  </ExtendedData>
+  <Point>
+    <coordinates>-79.82785749232232,43.516894976301614 </coordinates>
+  </Point>
+</Placemark>
+</Document>
+</kml>

@@ -1,0 +1,251 @@
+point_id,ref_class,ref_name,unsure,lon,lat,imagery,note,labeller,recheck
+0,2,agriculture,0,-79.85112300257542,43.46445647809143,DigitalGlobe 20150521,ploughed field,"Claude (blind, Nov 16)",
+1,1,urban,0,-79.91853531952788,43.53156509852042,DigitalGlobe 20130905 + Google Earth 2015,field 2013 -> warehouse 2017; GE 3 Jul 2015: warehouse truck lot,Claude (Nov 16; after seeing aggregate row totals),
+2,1,urban,0,-79.80707249409117,43.554497374595854,DigitalGlobe 20150521,arterial road,"Claude (blind, Nov 16)",
+3,1,urban,0,-79.85864962550593,43.51774678501991,DigitalGlobe 20150521,houses,"Claude (blind, Nov 16)",
+4,1,urban,1,-79.81383592074195,43.436792781378344,DigitalGlobe 20141023 + Halton 2017 (stable),highway with field/lawn edge (stable),"Claude (blind, Nov 16)",urban (unsure)
+5,2,agriculture,0,-79.83472338184788,43.54586849332231,DigitalGlobe 20150521,ploughed field,"Claude (blind, Nov 16)",
+6,1,urban,0,-79.88438137360116,43.511247639679034,DigitalGlobe 20150521,downtown parking/buildings,"Claude (blind, Nov 16)",
+7,5,bare,0,-79.97176546563777,43.545292363405196,DigitalGlobe 20130905 + Halton 2017 (stable),quarry floor (stable),"Claude (blind, Nov 16)",
+8,1,urban,0,-79.9033891420161,43.52736894200364,DigitalGlobe 20150521,parking lot,"Claude (blind, Nov 16)",
+9,2,agriculture,0,-79.81171433362677,43.52618269501612,DigitalGlobe 20150521,field,"Claude (blind, Nov 16)",
+10,1,urban,0,-79.8773151687334,43.49199951216692,DigitalGlobe 20150521,intersection,"Claude (blind, Nov 16)",
+11,1,urban,0,-79.85536572461784,43.514742574331294,DigitalGlobe 20150521,houses,"Claude (blind, Nov 16)",
+12,2,agriculture,0,-79.83886458099214,43.54293926655033,DigitalGlobe 20150521,ploughed field,"Claude (blind, Nov 16)",
+13,1,urban,0,-79.8485883624476,43.5198068981623,DigitalGlobe 20150521,houses/street,"Claude (blind, Nov 16)",
+14,1,urban,0,-79.87997974977358,43.528492623552225,DigitalGlobe 20150521,houses,"Claude (blind, Nov 16)",
+15,2,agriculture,0,-79.82965890844976,43.46207776314683,DigitalGlobe 20141023 + Halton 2017 (stable),field (stable),"Claude (blind, Nov 16)",
+16,2,agriculture,0,-79.83252171994398,43.544495410417156,DigitalGlobe 20150521,ploughed field,"Claude (blind, Nov 16)",
+17,1,urban,0,-79.85014469295493,43.51604080850335,DigitalGlobe 20150521,commercial parking,"Claude (blind, Nov 16)",
+18,2,agriculture,0,-79.87311971229674,43.478181766743425,DigitalGlobe 20150521,ploughed field by road,"Claude (blind, Nov 16)",
+19,1,urban,0,-79.9032618931369,43.53439096947836,DigitalGlobe 20150521,industrial yard,"Claude (blind, Nov 16)",
+20,5,bare,1,-79.97032623483243,43.54257816325191,DigitalGlobe 20130905 + Halton 2017 (stable),quarry floor 2013; berm 2017,"Claude (blind, Nov 16)",bare
+21,1,urban,0,-79.86205112867795,43.53425831490581,DigitalGlobe 20150521,houses,"Claude (blind, Nov 16)",
+22,5,bare,1,-79.96436112082951,43.52226489575945,DigitalGlobe 20130905 + Google Earth 2015,quarry with shrubs 2013 -> flooded 2017; GE 24 Jun 2015: quarry floor next to shallow pools,Claude (Nov 16; after seeing aggregate row totals),bare (unsure)
+23,1,urban,0,-79.86089171024045,43.53667788887636,DigitalGlobe 20150521,houses,"Claude (blind, Nov 16)",
+24,2,agriculture,0,-79.82016664100773,43.49250455104384,DigitalGlobe 20141023 + Halton 2017 (stable),field (stable),"Claude (blind, Nov 16)",
+25,1,urban,0,-79.89811882952708,43.53137014156945,DigitalGlobe 20150521,highway 401,"Claude (blind, Nov 16)",
+26,1,urban,1,-79.78004590042751,43.531791875709025,DigitalGlobe 20150521,rural yard with buildings,"Claude (blind, Nov 16)",urban
+27,1,urban,1,-79.89844087469797,43.53407449329483,DigitalGlobe 20150521,vegetated rail/ditch strip between industrial lot and construction pad,"Claude (blind, Nov 16)",forest (unsure)
+28,2,agriculture,0,-79.91122962536946,43.54554223557126,DigitalGlobe 20130905 + Halton 2017 (stable),field (stable),"Claude (blind, Nov 16)",
+29,1,urban,0,-79.90412172835305,43.527916216880755,DigitalGlobe 20150521,parking lot,"Claude (blind, Nov 16)",
+30,1,urban,0,-79.85082735793304,43.53873815832954,DigitalGlobe 20150521,large building,"Claude (blind, Nov 16)",
+31,1,urban,0,-79.88670583953412,43.526127195825595,DigitalGlobe 20150521,townhouses,"Claude (blind, Nov 16)",
+32,1,urban,0,-79.84063948366432,43.52783031311373,DigitalGlobe 20150521,houses,"Claude (blind, Nov 16)",
+33,1,urban,0,-79.83967091481149,43.52025698864477,DigitalGlobe 20150521,houses/street,"Claude (blind, Nov 16)",
+34,1,urban,1,-79.90684627687847,43.50038947885174,DigitalGlobe 20150521,rural residential lawn and house,"Claude (blind, Nov 16)",urban
+35,1,urban,0,-79.85695718094259,43.509085860178004,DigitalGlobe 20150521,houses,"Claude (blind, Nov 16)",
+36,1,urban,0,-79.90772148773428,43.534163540170724,DigitalGlobe 20130905 + Halton 2017 (stable),industrial building (stable),"Claude (blind, Nov 16)",
+37,1,urban,0,-79.8555224079751,43.5260894001638,DigitalGlobe 20150521,houses/street,"Claude (blind, Nov 16)",
+38,2,agriculture,1,-79.84728469213407,43.52978838329347,DigitalGlobe 20150521,old field/meadow with tracks,"Claude (blind, Nov 16)",agriculture (unsure)
+39,1,urban,0,-79.88450647831176,43.54474435660976,DigitalGlobe 20150521,parking lot,"Claude (blind, Nov 16)",
+40,2,agriculture,0,-79.83231984940932,43.49722146768406,DigitalGlobe 20141023 + Halton 2017 (stable),field (stable),"Claude (blind, Nov 16)",
+41,3,forest,1,-79.97161913281731,43.53205492771014,DigitalGlobe 20130905 + Halton 2017 (stable),woodland crossed by narrow road (stable),"Claude (blind, Nov 16)",forest (unsure)
+42,1,urban,0,-79.88450149770634,43.54501443220964,DigitalGlobe 20150521,parking lot,"Claude (blind, Nov 16)",
+43,1,urban,0,-79.75426934101566,43.503420919958145,DigitalGlobe 20141023 + Halton 2017 (stable),highway 401 (stable),"Claude (blind, Nov 16)",
+44,1,urban,0,-79.88468573404788,43.53502162618031,DigitalGlobe 20150521,industrial roof,"Claude (blind, Nov 16)",
+45,1,urban,0,-79.91928256427776,43.53130203979665,DigitalGlobe 20130905 + Google Earth 2015,field 2013 -> warehouse 2017; GE 3 Jul 2015: warehouse roof,Claude (Nov 16; after seeing aggregate row totals),
+46,2,agriculture,0,-79.93455925643629,43.52820393010675,DigitalGlobe 20130905 + Halton 2017 (stable),field by road (stable),"Claude (blind, Nov 16)",
+47,2,agriculture,0,-80.12374131922311,43.5903183379211,DigitalGlobe 20130905 + Halton 2017 (stable),field (stable),"Claude (blind, Nov 16)",
+48,1,urban,0,-79.87016441264628,43.51732091110688,DigitalGlobe 20150521,townhouses with trees,"Claude (blind, Nov 16)",
+49,1,urban,0,-79.9117369674961,43.53798358109973,DigitalGlobe 20130905 + Halton 2017 (stable),industrial building (stable),"Claude (blind, Nov 16)",
+50,1,urban,1,-79.78087759421187,43.56421557226997,CNES/Airbus DS 20130422 + Halton 2017 (stable),highway verge strip,"Claude (blind, Nov 16)",urban (unsure)
+51,3,forest,1,-80.09421132944871,43.601703450034364,DigitalGlobe 20130905 + Halton 2017 (stable),forest crossed by road,"Claude (blind, Nov 16)",forest (unsure)
+52,2,agriculture,0,-79.80745841176126,43.49723496937503,DigitalGlobe 20141023 + Halton 2017 (stable),field,"Claude (blind, Nov 16)",
+53,2,agriculture,0,-79.82377050261083,43.574389383317886,DigitalGlobe 20150521,field,"Claude (blind, Nov 16)",
+54,1,urban,1,-80.02077299639585,43.568953324201146,DigitalGlobe 20130905 + Halton 2017 (stable),rural house lot with trees,"Claude (blind, Nov 16)",urban (unsure)
+55,3,forest,1,-79.95224425192932,43.42869030750829,DigitalGlobe 20150506,tree clump next to greenhouses,"Claude (blind, Nov 16)",urban (unsure)
+56,5,bare,1,-79.83738824135789,43.465128024181915,DigitalGlobe 20141023 + Halton 2017 (stable),disturbed bare patch at field/woodland edge,"Claude (blind, Nov 16)",agriculture (unsure)
+57,3,forest,0,-79.95434998556522,43.45707314932846,DigitalGlobe 20150506,forest,"Claude (blind, Nov 16)",
+58,2,agriculture,0,-80.0845839141333,43.62377675945476,DigitalGlobe 20130905 + Halton 2017 (stable),hay field,"Claude (blind, Nov 16)",
+59,2,agriculture,0,-79.88138368407515,43.47259024446585,DigitalGlobe 20150521,field,"Claude (blind, Nov 16)",
+60,2,agriculture,0,-79.7609752728648,43.502143166641574,DigitalGlobe 20141023 + Halton 2017 (stable),field,"Claude (blind, Nov 16)",
+61,2,agriculture,0,-79.81446218522517,43.55646511309833,DigitalGlobe 20150521,field,"Claude (blind, Nov 16)",
+62,1,urban,0,-79.88829469769148,43.52047002796644,DigitalGlobe 20150521,schoolyard grass,"Claude (blind, Nov 16)",
+63,2,agriculture,0,-79.81950848278119,43.450087783725344,DigitalGlobe 20141023 + Halton 2017 (stable),field,"Claude (blind, Nov 16)",
+64,3,forest,1,-80.03505361806138,43.48884745043752,DigitalGlobe 20130905 + Halton 2017 (stable),forest with gravel road,"Claude (blind, Nov 16)",forest
+65,2,agriculture,0,-79.78037787120364,43.51531781477906,DigitalGlobe 20141023 + Halton 2017 (stable),field,"Claude (blind, Nov 16)",
+66,2,agriculture,1,-79.97512744763506,43.478331270680556,DigitalGlobe 20150506,pasture edge by woodlot,"Claude (blind, Nov 16)",forest (unsure)
+67,2,agriculture,1,-79.84987789732729,43.53008462600744,DigitalGlobe 20150521,meadow/stream corridor behind houses,"Claude (blind, Nov 16)",agriculture (unsure)
+68,2,agriculture,0,-79.81951898935458,43.449547635812074,DigitalGlobe 20141023 + Halton 2017 (stable),field,"Claude (blind, Nov 16)",
+69,2,agriculture,1,-80.02141553556763,43.552211132363006,DigitalGlobe 20130905 + Halton 2017 (stable),meadow/rural lot with trees,"Claude (blind, Nov 16)",urban (unsure)
+70,2,agriculture,0,-79.78871311592414,43.52540105161496,DigitalGlobe 20150521,field,"Claude (blind, Nov 16)",
+71,2,agriculture,1,-79.834237943788,43.45537134610737,DigitalGlobe 20141023 + Halton 2017 (stable),overgrown pasture with scattered trees,"Claude (blind, Nov 16)",agriculture (unsure)
+72,2,agriculture,1,-80.00525405183629,43.47346491751475,DigitalGlobe 20130905 + Halton 2017 (stable),meadow/shrub old field,"Claude (blind, Nov 16)",forest (unsure)
+73,2,agriculture,1,-79.75223439934862,43.530141082919094,DigitalGlobe 20150528,farmyard edge/field,"Claude (blind, Nov 16)",agriculture (unsure)
+74,3,forest,1,-80.03900858360747,43.566947080272406,DigitalGlobe 20130905 + Halton 2017 (stable),shrubs and trees in meadow,"Claude (blind, Nov 16)",forest (unsure)
+75,1,urban,1,-79.82103315692949,43.543297010620144,DigitalGlobe 20150521,golf course,"Claude (blind, Nov 16)",urban (unsure)
+76,3,forest,0,-80.07183009799859,43.534263051063675,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+77,2,agriculture,1,-80.05825311587006,43.59547017845005,DigitalGlobe 20130905 + Halton 2017 (stable),pasture/hay by rural estate,"Claude (blind, Nov 16)",agriculture (unsure)
+78,2,agriculture,0,-79.76233791519623,43.508100684765935,DigitalGlobe 20141023 + Halton 2017 (stable),field,"Claude (blind, Nov 16)",
+79,3,forest,0,-79.92254789745206,43.47298557272287,DigitalGlobe 20150506,forest,"Claude (blind, Nov 16)",
+80,3,forest,1,-79.91055160616374,43.50069497345434,DigitalGlobe 20130905 + Halton 2017 (stable),woodland next to house,"Claude (blind, Nov 16)",forest (unsure)
+81,1,urban,1,-79.81779119694959,43.48113469931702,DigitalGlobe 20141023 + Halton 2017 (stable),golf course green,"Claude (blind, Nov 16)",urban
+82,2,agriculture,0,-80.06523026791768,43.60092989522447,DigitalGlobe 20130905 + Halton 2017 (stable),hay field,"Claude (blind, Nov 16)",
+83,1,urban,1,-80.08497378465553,43.573537078897616,DigitalGlobe 20130905 + Halton 2017 (stable),rural residential lawn and trees,"Claude (blind, Nov 16)",agriculture (unsure)
+84,2,agriculture,0,-79.81576135730964,43.54702425493422,DigitalGlobe 20150521,ploughed field,"Claude (blind, Nov 16)",
+85,3,forest,1,-79.79875171107909,43.543335174450306,DigitalGlobe 20150521,treed ravine in golf course,"Claude (blind, Nov 16)",urban (unsure)
+86,2,agriculture,0,-79.91434409077823,43.496138899358854,DigitalGlobe 20150506,ploughed field,"Claude (blind, Nov 16)",
+87,2,agriculture,1,-80.05418703460975,43.57031515136258,DigitalGlobe 20130905 + Halton 2017 (stable),field clearing at forest edge,"Claude (blind, Nov 16)",agriculture (unsure)
+88,1,urban,1,-79.81801550198622,43.545696964762364,DigitalGlobe 20150521,rural house and yard among trees,"Claude (blind, Nov 16)",urban
+89,3,forest,1,-80.01418556732544,43.47165137706297,DigitalGlobe 20130905 + Halton 2017 (stable),tree clump at rural lot,"Claude (blind, Nov 16)",forest (unsure)
+90,1,urban,1,-80.04888519816821,43.52948233412437,DigitalGlobe 20130905 + Halton 2017 (stable),rural estate driveway and lawn,"Claude (blind, Nov 16)",urban
+91,3,forest,1,-79.77028159322532,43.51899140787717,DigitalGlobe 20150528,leafless woodland next to nursery yard,"Claude (blind, Nov 16)",agriculture (unsure)
+92,2,agriculture,1,-79.95624926101803,43.47599947153217,DigitalGlobe 20150506,pasture clearing at forest edge,"Claude (blind, Nov 16)",agriculture
+93,2,agriculture,0,-79.80553379544645,43.55718254049954,DigitalGlobe 20150521,field by road,"Claude (blind, Nov 16)",
+94,2,agriculture,0,-80.00038244373413,43.45397318091256,DigitalGlobe 20130905 + Halton 2017 (stable),pasture/field with lane,"Claude (blind, Nov 16)",
+95,1,urban,1,-80.0585183767655,43.578454612572315,DigitalGlobe 20130905 + Halton 2017 (stable),horse barn complex,"Claude (blind, Nov 16)",urban
+96,2,agriculture,0,-79.944288253083,43.43861192324263,DigitalGlobe 20150506,pasture with cattle,"Claude (blind, Nov 16)",
+97,1,urban,0,-79.77439723958007,43.49904633459893,DigitalGlobe 20141023 + Halton 2017 (stable),farmhouse,"Claude (blind, Nov 16)",
+98,3,forest,1,-80.0492097369244,43.532456414907806,DigitalGlobe 20130905 + Halton 2017 (stable),shrubs/trees at rural lot,"Claude (blind, Nov 16)",forest (unsure)
+99,3,forest,1,-80.04981417725614,43.51760451826714,DigitalGlobe 20130905 + Halton 2017 (stable),roadside treeline,"Claude (blind, Nov 16)",agriculture (unsure)
+100,3,forest,0,-79.91429569591587,43.49883970487831,DigitalGlobe 20150506,forest,"Claude (blind, Nov 16)",
+101,2,agriculture,0,-79.91996636199234,43.47215083310746,DigitalGlobe 20150506,field edge by treeline,"Claude (blind, Nov 16)",
+102,3,forest,0,-80.07458870665994,43.572372988850596,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+103,2,agriculture,1,-79.80758246013662,43.45320556598001,DigitalGlobe 20141023 + Halton 2017 (stable),shrubby old field,"Claude (blind, Nov 16)",forest (unsure)
+104,3,forest,1,-80.04263744312365,43.572380002735315,DigitalGlobe 20130905 + Halton 2017 (stable),forest with small clearing,"Claude (blind, Nov 16)",forest (unsure)
+105,3,forest,1,-79.94408406601934,43.51424576995627,DigitalGlobe 20130905 + Halton 2017 (stable),trees by building and pond,"Claude (blind, Nov 16)",forest (unsure)
+106,3,forest,0,-80.02340041877179,43.475242121247696,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+107,3,forest,0,-80.07606223523103,43.57319527875474,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+108,3,forest,0,-79.80253679885664,43.48340708676774,DigitalGlobe 20141023 + Halton 2017 (stable),woodland,"Claude (blind, Nov 16)",
+109,3,forest,0,-80.06712161231192,43.574743412319904,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+110,2,agriculture,1,-79.94848043074006,43.49618782660187,DigitalGlobe 20130905 + Halton 2017 (stable),meadow between hedgerows,"Claude (blind, Nov 16)",agriculture (unsure)
+111,3,forest,1,-80.02358095848138,43.51009007605136,DigitalGlobe 20130905 + Halton 2017 (stable),plantation edge,"Claude (blind, Nov 16)",forest
+112,3,forest,0,-80.11322777647955,43.54701741243657,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+113,3,forest,0,-80.02834881848045,43.51364233852884,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+114,3,forest,0,-80.10287741176049,43.56881674862817,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+115,3,forest,0,-80.08168375660844,43.569999088109576,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+116,1,urban,1,-79.81867367362958,43.55002574777524,DigitalGlobe 20150521,rural residence trees and lawn,"Claude (blind, Nov 16)",urban
+117,3,forest,1,-80.01074769140001,43.52321593284477,DigitalGlobe 20130905 + Halton 2017 (stable),trees/shrubs in old field,"Claude (blind, Nov 16)",forest
+118,3,forest,0,-80.03204268901732,43.514754176970115,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+119,3,forest,0,-80.13387520802924,43.55744044820861,DigitalGlobe 20130905 + Halton 2017 (stable),conifer plantation by house,"Claude (blind, Nov 16)",
+120,3,forest,0,-79.95139986695537,43.47757586506863,DigitalGlobe 20150506,conifer plantation,"Claude (blind, Nov 16)",
+121,3,forest,0,-80.04370508692547,43.481356563928045,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+122,3,forest,1,-80.1114544575331,43.54133101429454,DigitalGlobe 20130905 + Halton 2017 (stable),trees at rural lot,"Claude (blind, Nov 16)",forest (unsure)
+123,3,forest,0,-80.05927539847681,43.601421290667275,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+124,3,forest,0,-79.9465408381129,43.47969221838951,DigitalGlobe 20150506,forest,"Claude (blind, Nov 16)",
+125,3,forest,0,-80.01791109102325,43.56217567774929,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+126,3,forest,0,-79.9758085282582,43.45996866303398,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+127,3,forest,1,-80.06508026268887,43.58661216324656,DigitalGlobe 20130905 + Halton 2017 (stable),road through conifer plantation,"Claude (blind, Nov 16)",forest (unsure)
+128,3,forest,0,-80.0031374774089,43.53449509993863,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+129,3,forest,0,-79.97844492690713,43.50159189478711,DigitalGlobe 20130905 + Halton 2017 (stable),meadow/shrub old field,"Claude (blind, Nov 16)",forest
+130,3,forest,0,-80.08820764097162,43.605437434522116,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+131,3,forest,0,-80.06302681852092,43.57525017137199,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+132,3,forest,1,-79.98547990191705,43.436013394177166,DigitalGlobe 20130905 + Halton 2017 (stable),trees by rural road,"Claude (blind, Nov 16)",forest (unsure)
+133,2,agriculture,1,-79.9873903952756,43.49924033280657,DigitalGlobe 20130905 + Halton 2017 (stable),meadow under hydro line,"Claude (blind, Nov 16)",agriculture (unsure)
+134,3,forest,0,-80.06873762151577,43.590423737774,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+135,3,forest,0,-79.98348176726702,43.46679034843551,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+136,3,forest,0,-80.0843935643796,43.58730872833592,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+137,3,forest,1,-79.96997746483693,43.43209298189171,DigitalGlobe 20150506,young plantation rows in forest,"Claude (blind, Nov 16)",agriculture (unsure)
+138,3,forest,1,-80.04710793196132,43.571606982376125,DigitalGlobe 20130905 + Halton 2017 (stable),forest edge by wetland,"Claude (blind, Nov 16)",forest (unsure)
+139,3,forest,0,-79.98423698004382,43.465986675352745,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+140,3,forest,1,-80.14125321559166,43.561007726644,DigitalGlobe 20130905 + Halton 2017 (stable),treeline lane in estate pasture,"Claude (blind, Nov 16)",agriculture (unsure)
+141,4,water,1,-80.02169075614195,43.55815622346367,DigitalGlobe 20130905 + Halton 2017 (stable),marsh/wetland (emergent vegetation),"Claude (blind, Nov 16)",forest (unsure)
+142,3,forest,0,-79.9999123816141,43.52744367355165,DigitalGlobe 20130905 + Halton 2017 (stable),forest,"Claude (blind, Nov 16)",
+143,3,forest,1,-79.79157991839877,43.530563756224964,DigitalGlobe 20150521,leafless woodland,"Claude (blind, Nov 16)",forest (unsure)
+144,3,forest,1,-80.0564790673707,43.566282233098185,DigitalGlobe 20130905 + Halton 2017 (stable),trees in old field,"Claude (blind, Nov 16)",forest (unsure)
+145,3,forest,1,-79.9196151956846,43.51266653025162,DigitalGlobe 20130905 + Halton 2017 (stable),woodland strip,"Claude (blind, Nov 16)",forest (unsure)
+146,1,urban,1,-79.85485334178146,43.502581786488236,DigitalGlobe 20150521,house among large trees,"Claude (blind, Nov 16)",urban (unsure)
+147,3,forest,1,-80.10304288290219,43.532621313349594,DigitalGlobe 20130905 + Halton 2017 (stable),swamp forest edge,"Claude (blind, Nov 16)",forest (unsure)
+148,3,forest,1,-80.08768059820517,43.59111673065414,DigitalGlobe 20130905 + Halton 2017 (stable),trees in estate subdivision,"Claude (blind, Nov 16)",forest (unsure)
+149,3,forest,1,-80.06970127279675,43.576115052074144,DigitalGlobe 20130905 + Halton 2017 (stable),forest edge,"Claude (blind, Nov 16)",forest (unsure)
+150,4,water,0,-79.97707330207439,43.538856985678564,DigitalGlobe 20130905 + Halton 2017 (stable),lake/flooded quarry,"Claude (blind, Nov 16)",
+151,4,water,1,-80.00922258552966,43.57101479164053,DigitalGlobe 20130905 + Halton 2017 (stable),pond with grassy edge,"Claude (blind, Nov 16)",water
+152,4,water,0,-80.01003121079408,43.476207659471605,DigitalGlobe 20130905 + Halton 2017 (stable),pond,"Claude (blind, Nov 16)",
+153,4,water,0,-79.9597865449811,43.52924662604247,DigitalGlobe 20130905 + Halton 2017 (stable),lake,"Claude (blind, Nov 16)",
+154,5,bare,1,-79.97990222668723,43.54725612924573,DigitalGlobe 20130905 + Halton 2017 (stable),quarry floor with water channels,"Claude (blind, Nov 16)",water (unsure)
+155,4,water,1,-79.9662024156616,43.43611085863255,DigitalGlobe 20150506,river/pond edge with trees,"Claude (blind, Nov 16)",forest (unsure)
+156,4,water,0,-79.96493082864906,43.510654642423354,DigitalGlobe 20130905 + Halton 2017 (stable),river/lake,"Claude (blind, Nov 16)",
+157,4,water,0,-79.97379149371397,43.53531594951241,DigitalGlobe 20130905 + Halton 2017 (stable),lake/flooded quarry,"Claude (blind, Nov 16)",
+158,4,water,0,-79.97230653274681,43.53530261041139,DigitalGlobe 20130905 + Halton 2017 (stable),lake/flooded quarry,"Claude (blind, Nov 16)",
+159,5,bare,1,-79.97836678712034,43.55021378718866,DigitalGlobe 20130905 + Halton 2017 (stable),quarry floor with small pools,"Claude (blind, Nov 16)",water (unsure)
+160,4,water,1,-79.92707539056198,43.51057577777296,DigitalGlobe 20130905 + Halton 2017 (stable),pond edge,"Claude (blind, Nov 16)",water (unsure)
+161,4,water,0,-79.95574576570787,43.44060804042528,DigitalGlobe 20150506,pond,"Claude (blind, Nov 16)",
+162,4,water,1,-79.94930672235479,43.49133313992349,DigitalGlobe 20130905 + Halton 2017 (stable),pond edge,"Claude (blind, Nov 16)",water (unsure)
+163,4,water,0,-79.96424096764954,43.52928706886423,DigitalGlobe 20130905 + Halton 2017 (stable),shallow lake,"Claude (blind, Nov 16)",
+164,4,water,0,-79.95669245799556,43.51490177604773,DigitalGlobe 20130905 + Halton 2017 (stable),pond,"Claude (blind, Nov 16)",
+165,5,bare,1,-79.96335401080981,43.51604287615681,DigitalGlobe 20130905 + Google Earth 2015,dry quarry floor 2013 -> flooded 2017; GE Aug 2015: quarry floor/fill edge,"Claude (blind, Nov 16)",bare (unsure)
+166,4,water,1,-79.96294588312786,43.51820018149838,DigitalGlobe 20130905 + Google Earth 2015,dry quarry floor 2013 -> flooded 2017; GE Aug 2015: shallow water in flooding quarry,"Claude (blind, Nov 16)",bare (unsure)
+167,5,bare,1,-79.96334938684707,43.516312960111776,DigitalGlobe 20130905 + Google Earth 2015,dry quarry floor 2013 -> flooded 2017; GE Aug 2015: quarry floor/fill edge,"Claude (blind, Nov 16)",bare (unsure)
+168,5,bare,1,-79.97689516515685,43.549390253378256,DigitalGlobe 20130905 + Halton 2017 (stable),quarry floor with wet patches,"Claude (blind, Nov 16)",water (unsure)
+169,4,water,0,-79.96270986851505,43.5319744393733,DigitalGlobe 20130905 + Halton 2017 (stable),lake,"Claude (blind, Nov 16)",
+170,5,bare,1,-79.96402231473735,43.520370946600636,DigitalGlobe 20130905 + Google Earth 2015,dry quarry floor 2013 -> flooded 2017; GE Aug 2015: exposed quarry floor,"Claude (blind, Nov 16)",bare (unsure)
+171,4,water,0,-79.97190316991951,43.5371898587513,DigitalGlobe 20130905 + Halton 2017 (stable),lake/flooded quarry,"Claude (blind, Nov 16)",
+172,4,water,0,-79.81200516177933,43.47351117041095,DigitalGlobe 20141023 + Halton 2017 (stable),irrigation pond,"Claude (blind, Nov 16)",
+173,4,water,0,-79.8658392621069,43.530244088687716,DigitalGlobe 20150521,stormwater pond,"Claude (blind, Nov 16)",
+174,4,water,1,-79.96000343826807,43.43011179179188,DigitalGlobe 20150506,pond with grassy rim,"Claude (blind, Nov 16)",water
+175,4,water,0,-79.87856798947082,43.48444825846165,DigitalGlobe 20150521,stormwater pond,"Claude (blind, Nov 16)",
+176,4,water,1,-79.94831165592466,43.505910828462895,DigitalGlobe 20130905 + Halton 2017 (stable),reservoir (drawn down Sep 2013; full 2017),"Claude (blind, Nov 16)",water
+177,4,water,1,-79.96407314898259,43.51740002385411,DigitalGlobe 20130905 + Google Earth 2015,dry quarry floor 2013 -> flooded 2017; GE Jun 2015: shallow water in flooding quarry,"Claude (blind, Nov 16)",bare (unsure)
+178,4,water,0,-79.95835287021124,43.52626219380893,DigitalGlobe 20130905 + Halton 2017 (stable),lake,"Claude (blind, Nov 16)",
+179,4,water,1,-79.97010310379044,43.512051982978406,DigitalGlobe 20130905 + Halton 2017 (stable),pond shore,"Claude (blind, Nov 16)",water
+180,4,water,1,-79.81014416156984,43.54939704052519,DigitalGlobe 20150521,marsh with stream channel,"Claude (blind, Nov 16)",water (unsure)
+181,4,water,0,-79.97410778390497,43.53856028792141,DigitalGlobe 20130905 + Halton 2017 (stable),lake,"Claude (blind, Nov 16)",
+182,4,water,0,-79.95912774689812,43.52437837316268,DigitalGlobe 20130905 + Halton 2017 (stable),pond,"Claude (blind, Nov 16)",
+183,4,water,1,-79.94865458566282,43.50753473996627,DigitalGlobe 20130905 + Halton 2017 (stable),reservoir (drawn down 2013),"Claude (blind, Nov 16)",water
+184,4,water,0,-79.96603948227167,43.510934800323106,DigitalGlobe 20130905 + Halton 2017 (stable),lake,"Claude (blind, Nov 16)",
+185,3,forest,1,-80.02603701246433,43.54198585835461,DigitalGlobe 20130905 + Halton 2017 (stable),swamp/treed wetland,"Claude (blind, Nov 16)",forest (unsure)
+186,4,water,0,-80.0868801048648,43.619473180068844,DigitalGlobe 20130905 + Halton 2017 (stable),pond,"Claude (blind, Nov 16)",
+187,4,water,0,-79.95963284317614,43.43010842052789,DigitalGlobe 20150506,pond,"Claude (blind, Nov 16)",
+188,4,water,0,-79.94864052107691,43.50834498920661,DigitalGlobe 20130905 + Halton 2017 (stable),lake,"Claude (blind, Nov 16)",
+189,4,water,1,-79.94483569391872,43.513712457637766,DigitalGlobe 20130905 + Halton 2017 (stable),pond shore,"Claude (blind, Nov 16)",water (unsure)
+190,4,water,1,-79.96444889764837,43.51713330207793,DigitalGlobe 20130905 + Google Earth 2015,dry quarry floor 2013 -> flooded 2017; GE Aug 2015: shallow water in flooding quarry,"Claude (blind, Nov 16)",bare (unsure)
+191,1,urban,1,-79.75199316454905,43.50582722315918,DigitalGlobe 20141023 + Halton 2017 (stable),highway 401 shoulder,"Claude (blind, Nov 16)",urban
+192,4,water,1,-79.92651033962379,43.500575804315154,DigitalGlobe 20130905 + Halton 2017 (stable),lake shore,"Claude (blind, Nov 16)",water (unsure)
+193,4,water,0,-79.85325675969258,43.508508551816014,DigitalGlobe 20150521,stormwater pond,"Claude (blind, Nov 16)",
+194,4,water,1,-79.9645613410732,43.53226134831829,DigitalGlobe 20130905 + Halton 2017 (stable),lake shore by island,"Claude (blind, Nov 16)",water (unsure)
+195,4,water,1,-79.85588480074802,43.50691412749796,DigitalGlobe 20150521,stormwater pond edge,"Claude (blind, Nov 16)",water
+196,4,water,0,-79.96418865248809,43.510647920762516,DigitalGlobe 20130905 + Halton 2017 (stable),lake,"Claude (blind, Nov 16)",
+197,4,water,0,-79.96902519478158,43.53176143995207,DigitalGlobe 20130905 + Halton 2017 (stable),lake channel,"Claude (blind, Nov 16)",
+198,4,water,1,-79.96597699854703,43.53632603710796,DigitalGlobe 20130905 + Halton 2017 (stable),channel by quarry road,"Claude (blind, Nov 16)",water (unsure)
+199,3,forest,1,-80.02643003215431,43.540638580919406,DigitalGlobe 20130905 + Halton 2017 (stable),treed wetland/swamp,"Claude (blind, Nov 16)",forest
+200,1,urban,0,-79.86749081451772,43.52134633680222,DigitalGlobe 20150521,industrial building,"Claude (blind, Nov 16)",
+201,1,urban,0,-79.87122509641193,43.48032409446027,DigitalGlobe 20150521,street/houses at subdivision edge,"Claude (blind, Nov 16)",
+202,1,urban,0,-79.83730637875837,43.50807732391425,DigitalGlobe 20141023 + Halton 2017 (stable),shopping plaza,"Claude (blind, Nov 16)",
+203,2,agriculture,0,-79.82115973567905,43.57490273494689,DigitalGlobe 20150521,field,"Claude (blind, Nov 16)",
+204,2,agriculture,0,-79.84536690563031,43.53301052551578,DigitalGlobe 20150521,field with farm lane,"Claude (blind, Nov 16)",
+205,2,agriculture,0,-79.802704976141,43.49367364926159,DigitalGlobe 20141023 + Halton 2017 (stable),field,"Claude (blind, Nov 16)",
+206,3,forest,1,-79.94873896087802,43.50267324202708,DigitalGlobe 20130905 + Halton 2017 (stable),trees at edge of parking/rail lot,"Claude (blind, Nov 16)",urban (unsure)
+207,1,urban,0,-79.85255045411685,43.5066105848824,DigitalGlobe 20150521,building and walkway,"Claude (blind, Nov 16)",
+208,2,agriculture,0,-79.79835463470255,43.563320131810556,DigitalGlobe 20150521,field,"Claude (blind, Nov 16)",
+209,2,agriculture,0,-79.81607180562689,43.51218140315033,DigitalGlobe 20141023 + Halton 2017 (stable),field,"Claude (blind, Nov 16)",
+210,2,agriculture,0,-79.83486483950246,43.49994869300904,DigitalGlobe 20141023 + Halton 2017 (stable),field,"Claude (blind, Nov 16)",
+211,2,agriculture,0,-79.79950098617793,43.56171143839016,DigitalGlobe 20150521,field,"Claude (blind, Nov 16)",
+212,2,agriculture,0,-79.80309727757454,43.49259725239288,DigitalGlobe 20141023 + Halton 2017 (stable),field,"Claude (blind, Nov 16)",
+213,5,bare,1,-79.84665038951557,43.52410936440018,DigitalGlobe 20150521,graded lot next to new houses,"Claude (blind, Nov 16)",urban (unsure)
+214,1,urban,0,-79.93839795449472,43.45746640930461,DigitalGlobe 20150506,large farm/institutional building and driveway,"Claude (blind, Nov 16)",
+215,2,agriculture,0,-79.79482365542303,43.57273725499215,CNES/Airbus DS 20130422 + Halton 2017 (stable),field,"Claude (blind, Nov 16)",
+216,2,agriculture,0,-79.82515790196571,43.5603572606914,DigitalGlobe 20150521,field,"Claude (blind, Nov 16)",
+217,1,urban,1,-79.76986657878147,43.5211479409038,DigitalGlobe 20150528,gravel work yard by greenhouses,"Claude (blind, Nov 16)",urban (unsure)
+218,1,urban,0,-79.87976212493082,43.50012730635498,DigitalGlobe 20150521,parking lot,"Claude (blind, Nov 16)",
+219,2,agriculture,0,-79.76453664926834,43.50947509306577,DigitalGlobe 20141023 + Halton 2017 (stable),field,"Claude (blind, Nov 16)",
+220,5,bare,0,-79.91823652259659,43.527510395695295,DigitalGlobe 20130905 + Google Earth 2015,soil stockpile/ponds 2013 -> warehouse site 2017; GE 3 Jul 2015: graded construction site,Claude (Nov 16; after seeing aggregate row totals),
+221,2,agriculture,0,-79.80565671831283,43.49451490150898,DigitalGlobe 20141023 + Halton 2017 (stable),field,"Claude (blind, Nov 16)",
+222,2,agriculture,0,-79.79211116589295,43.55974273263975,DigitalGlobe 20150521,field,"Claude (blind, Nov 16)",
+223,2,agriculture,0,-79.80563542476203,43.49559518332733,DigitalGlobe 20141023 + Halton 2017 (stable),field,"Claude (blind, Nov 16)",
+224,5,bare,0,-79.7864756104211,43.56292452208351,CNES/Airbus DS 20130422 + Google Earth 2015,field 2013 -> industrial yard 2017; GE 15 Jul 2015: construction site with equipment,Claude (Nov 16; after seeing aggregate row totals),
+225,2,agriculture,0,-79.87203220079857,43.47682040684967,DigitalGlobe 20150521,field,"Claude (blind, Nov 16)",
+226,2,agriculture,0,-79.80531237268981,43.49316067312719,DigitalGlobe 20141023 + Halton 2017 (stable),field,"Claude (blind, Nov 16)",
+227,2,agriculture,0,-79.85116125978068,43.48201513686318,DigitalGlobe 20150521,field,"Claude (blind, Nov 16)",
+228,2,agriculture,0,-79.90891903018445,43.55011231759199,DigitalGlobe 20130905 + Halton 2017 (stable),field,"Claude (blind, Nov 16)",
+229,2,agriculture,0,-79.77870882881518,43.542852683777,DigitalGlobe 20150521,field,"Claude (blind, Nov 16)",
+230,5,bare,0,-79.92529865715582,43.5270367506849,DigitalGlobe 20130905 + Google Earth 2015,field 2013 -> warehouse 2017; GE 3 Jul 2015: graded warehouse pad,Claude (Nov 16; after seeing aggregate row totals),
+231,2,agriculture,0,-79.79886126807028,43.57521085354464,CNES/Airbus DS 20130422 + Halton 2017 (stable),field under hydro line,"Claude (blind, Nov 16)",
+232,2,agriculture,0,-79.8110345652485,43.5796600741372,DigitalGlobe 20150521,hay/pasture,"Claude (blind, Nov 16)",
+233,2,agriculture,0,-79.7425725205947,43.530575465883175,DigitalGlobe 20150528,field,"Claude (blind, Nov 16)",
+234,2,agriculture,0,-79.86094165790193,43.47481956298297,DigitalGlobe 20150521,field,"Claude (blind, Nov 16)",
+235,2,agriculture,0,-79.82139091744688,43.5249322421027,DigitalGlobe 20150521,field,"Claude (blind, Nov 16)",
+236,2,agriculture,0,-79.81211718069302,43.58129206271975,DigitalGlobe 20150521,field,"Claude (blind, Nov 16)",
+237,2,agriculture,0,-79.81999787488638,43.57732184961083,DigitalGlobe 20150521,field,"Claude (blind, Nov 16)",
+238,2,agriculture,0,-79.908928775043,43.549572162421015,DigitalGlobe 20130905 + Halton 2017 (stable),field,"Claude (blind, Nov 16)",
+239,3,forest,1,-79.98809826821635,43.54570822119397,DigitalGlobe 20130905 + Google Earth 2015,woodland edge/quarry road 2013 -> quarry edge 2017; GE 24 Jun 2015: forest ~15 m outside quarry rim,Claude (Nov 16; after seeing aggregate row totals),bare (unsure)
+240,5,bare,0,-79.98241963576041,43.55214080410128,DigitalGlobe 20130905 + Halton 2017 (stable),quarry haul road/floor,"Claude (blind, Nov 16)",
+241,1,urban,0,-79.99779212329842,43.47610103371591,DigitalGlobe 20130905 + Halton 2017 (stable),industrial yard,"Claude (blind, Nov 16)",
+242,2,agriculture,0,-79.90892390264756,43.54984224001313,DigitalGlobe 20130905 + Halton 2017 (stable),field,"Claude (blind, Nov 16)",
+243,1,urban,1,-79.93949607136622,43.45828698506315,DigitalGlobe 20150506,farm/industrial yard edge,"Claude (blind, Nov 16)",urban (unsure)
+244,2,agriculture,1,-79.84440268918945,43.544616126954494,DigitalGlobe 20150521,weedy old field by industrial yard,"Claude (blind, Nov 16)",agriculture (unsure)
+245,5,bare,0,-79.98315778380463,43.55241749633172,DigitalGlobe 20130905 + Google Earth 2015,shrubby land by quarry road 2013 -> quarry floor 2017; GE 24 Jun 2015: stripped ground by quarry haul road,Claude (Nov 16; after seeing aggregate row totals),
+246,1,urban,0,-79.99855676234274,43.497177670602746,DigitalGlobe 20130905 + Halton 2017 (stable),parking lot,"Claude (blind, Nov 16)",
+247,1,urban,0,-79.86094238845403,43.5142580214274,DigitalGlobe 20150521,park ballfield,"Claude (blind, Nov 16)",
+248,5,bare,0,-79.91746999819526,43.52885376568957,DigitalGlobe 20130905 + Google Earth 2015,disturbed field/drainage 2013 -> warehouse 2017; GE 3 Jul 2015: graded construction site,Claude (Nov 16; after seeing aggregate row totals),
+249,2,agriculture,0,-79.79937165737576,43.49336856646938,DigitalGlobe 20141023 + Halton 2017 (stable),field,"Claude (blind, Nov 16)",

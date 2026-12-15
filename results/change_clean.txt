@@ -1,0 +1,8 @@
+maps: clean (data/rf_clean/milton_rf_clean_{y}.tif)
+Milton 366.9 km2; in Greenbelt 243.7 km2 (66%)
+2005 farmland: total 197.4, in GB 103.0, outside 94.4
+2015 farmland: total 188.4, in GB 106.0, outside 82.4
+2025 farmland: total 150.8, in GB 96.2, outside 54.6
+2005-2015: ag->urban 13.00 km2; inside GB 1.43 (11%); outside 11.57 (89%); share of farmland lost: outside 12.3%, inside 1.4%
+2015-2025: ag->urban 30.01 km2; inside GB 6.87 (23%); outside 23.14 (77%); share of farmland lost: outside 28.1%, inside 6.5%
+2005-2025: ag->urban 43.54 km2; inside GB 8.09 (19%); outside 35.45 (81%); share of farmland lost: outside 37.6%, inside 7.8%

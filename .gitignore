@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.aux.xml
+.env
+# rebuilt from imagery, too large to store
+data/composites/
+data/stack/
+data/arcgis_final/*/work/
+data/ml_clean/
+data/svm_clean/
+data/rf_season*/
