@@ -46,6 +46,7 @@ The Town of Milton (367 km², 66% inside the Ontario Greenbelt). Landsat 5, 7, 8
   <img src="figures/fig_urban_area_ci.png" width="620" alt="Urban area in 2005, 2015 and 2025: pixel counts fall below the error-adjusted estimates and outside the 95% interval in 2015 and 2025">
 </p>
 
+- **Accuracy.** Figures are for the final maps. The consistency rule raised 2015 from 72.8% (kappa 0.65) and left the other years unchanged.
 - **Classifiers.** Random Forest and maximum likelihood did not differ significantly in any year. Of nine comparisons, only SVM against Random Forest in 2025 had p < 0.05 (p = 0.037), and it does not survive a Bonferroni correction.
 - **Hypotheses.** On the maps, urban area more than doubled (2.3 times) and 87% of new urban land was farmland (both decades pooled), as expected. The third, that growth would slow after 2015, is not supported by the maps and not settled by the adjusted areas.
 - **Farmland.** 22% of 2005 farmland became urban: 38% of farmland outside the Greenbelt and 8% inside.
