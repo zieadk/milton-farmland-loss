@@ -1,10 +1,26 @@
 # Farmland Loss to Urban Growth in Milton, Ontario, 2005–2025
 
+**[Interactive project page](https://zieadkaddoura.dev/projects/milton/)** · [zieadkaddoura.dev](https://zieadkaddoura.dev)
+
 How much farmland did one of the fastest-growing towns in the Greater Toronto Area lose, and how sure can we be? Landsat land cover maps show **43.5 km² of farmland becoming urban, 81% of it outside the Greenbelt**. Design-based area estimates then put the mapped areas in context: urban area in 2025 is **97 ± 23 km²**, not the 71 km² that counting pixels gives.
 
 <p align="center">
   <img src="figures/fig_farmland_to_urban_map.png" width="820" alt="Map of Milton showing farmland converted to urban land in 2005 to 2015 and 2015 to 2025, mostly outside the hatched Greenbelt area">
 </p>
+
+## Research
+
+**Question.** How much Milton farmland became urban between 2005 and 2025, and where?
+
+**The gap.** [Furberg & Ban (2012)](https://doi.org/10.1007/s00267-012-9944-0) mapped Greater Toronto's urban growth from satellite images, but only to 2005, the year the Greenbelt Plan took effect. This study extends the record by 20 years for one fast-growing town.
+
+| What the literature shows | What it decided here |
+|---|---|
+| A map needs its accuracy measured before its changes mean anything ([Foody 2002](https://doi.org/10.1016/S0034-4257(01)00295-4)) | Error matrix, kappa and per-class accuracy for every year |
+| Pixel counts are biased by map errors ([Olofsson et al. 2014](https://doi.org/10.1016/j.rse.2014.02.015)) | Stratified random sample, error-adjusted areas, 95% intervals |
+| Maps scored on the same points are not independent (Foody 2004, *PE&RS* 70, 627–633) | McNemar's test between classifiers |
+| Random Forest handles many correlated inputs well ([Belgiu & Drăguţ 2016](https://doi.org/10.1016/j.isprsjprs.2016.01.011)) | Main classifier, tested against maximum likelihood and SVM |
+| Urban land rarely reverts (Liu & Zhou 2004, *IJRS* 25, 1037–1050) | Consistency rule applied before measuring change |
 
 ## Data and study area
 
@@ -31,6 +47,7 @@ The Town of Milton (367 km², 66% inside the Ontario Greenbelt). Landsat 5, 7, 8
 </p>
 
 - **Classifiers.** Random Forest and maximum likelihood did not differ significantly in any year. Of nine comparisons, only SVM against Random Forest in 2025 had p < 0.05 (p = 0.037), and it does not survive a Bonferroni correction.
+- **Hypotheses.** On the maps, urban area more than doubled (2.3 times) and 87% of new urban land was farmland, as expected. The third, that growth would slow after 2015, is not supported by the maps and not settled by the adjusted areas.
 - **Farmland.** 22% of 2005 farmland became urban: 38% of farmland outside the Greenbelt and 8% inside.
 - **Did conversion speed up?** On the maps, yes: 1.3 to 3.0 km² per year. The error-adjusted areas do not confirm it. Their point estimates show urban growth slowing from 34 to 27 km² per decade, with wide intervals.
 
@@ -38,16 +55,8 @@ The Town of Milton (367 km², 66% inside the Ontario Greenbelt). Landsat 5, 7, 8
 
 - We did not test the change in conversion rate for significance, and the farmland conversion figures are mapped areas without confidence intervals.
 - Accuracy missed the 80% target in every year. In 2025, agriculture (user's accuracy 55%) and urban (59%) were often confused.
-- **2015 reference labels were made by an AI model (Claude)** from 2013–2017 aerial photos, and 90 of 250 are marked unsure. Twelve 2005 labels were not strictly blind. Details: [`results/quality_checks.md`](results/quality_checks.md).
+- Validation points were placed by stratified random sampling. Group members labelled 2005 and 2025; an AI model (Claude) labelled 2015 from 2013–2017 aerial photos, with 90 of 250 marked unsure. Twelve 2005 labels were not strictly blind. Details: [`results/quality_checks.md`](results/quality_checks.md).
 - With no map from before 2005, the Greenbelt pattern cannot be read as a causal effect.
-
-## Background and references
-
-- Olofsson et al. (2014), [Good practices for estimating area and assessing accuracy of land change](https://doi.org/10.1016/j.rse.2014.02.015)
-- Foody (2002), [Status of land cover classification accuracy assessment](https://doi.org/10.1016/S0034-4257(01)00295-4), and Foody (2004), Thematic map comparison, *PE&RS* 70, 627–633
-- Liu & Zhou (2004), Rule-based rationality evaluation of change detection, *IJRS* 25, 1037–1050
-- Furberg & Ban (2012), Urban sprawl in the Greater Toronto Area, *Environmental Management* 50, 1068–1088
-- Belgiu & Drăguţ (2016), [Random forest in remote sensing](https://doi.org/10.1016/j.isprsjprs.2016.01.011)
 
 ## Team and contributions
 
